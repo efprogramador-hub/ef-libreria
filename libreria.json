@@ -1,7 +1,7 @@
 {
   "programa": "LIBRERIA_EF",
-  "version": "1.0.4",
-  "fecha": "2026-12-20 13:17",
+  "version": "1.0.5",
+  "fecha": "2026-12-20 15:28",
   "cifrado": "AES-256-GCM",
   "archivos": [
     {
@@ -9,34 +9,34 @@
       "hoja": "CAFETERIA",
       "filas": 3498,
       "bytes": 461961,
-      "sha256": "6ce2eced6f9937dcacab8b1eb52e9c62cf4bc9f4eadff05026c27ccf8f6c4042"
+      "sha256": "ad8b8243b838f8bc301ee6153fb0b09c010905a521da2f00191106f299eb0fca"
     },
     {
       "nombre": "catalogo_restaurante_bar.json.enc",
       "hoja": "RESTAURANTE BAR",
       "filas": 6100,
       "bytes": 755440,
-      "sha256": "dd6a2a9e436e69f592befea5d454b82d3fb08e5085188c4f6622d7b0e7822590"
+      "sha256": "5d7881e23d89046b94230a85b814517758b3c830e7fdadd26beb2c029290e23b"
     },
     {
       "nombre": "catalogo_insumos_generales.json.enc",
       "hoja": "INSUMOS GENERALES",
-      "filas": 2019,
-      "bytes": 725483,
-      "sha256": "9bc290e0c2eca5884a2f697108fe3033f3b5b19e7b5f61e7a43cf60761a7e938"
+      "filas": 2040,
+      "bytes": 733775,
+      "sha256": "4fde4f0f49bd4a0301bfefa35766f6e1011e6bb7fcafac230b6c23c120098c8b"
     },
     {
       "nombre": "dibujos_1.zip.enc",
       "dibujos": 148,
       "bytes": 7872429,
-      "sha256": "a2a6eb5a3c4496231c3c49cff38c5d8e3c1884bb02f96134a3b1f9fe276eb95c"
+      "sha256": "c7fb834ff58942ce6a771167914c55350cc07fccbeb2986644a234c9a674eb8d"
     },
     {
       "nombre": "dibujos_2.zip.enc",
       "dibujos": 71,
       "bytes": 3558185,
-      "sha256": "153feddb73388b47ed9aba2ca5916eba9cd59c49f73ba554b9afebb2a1dc7b81"
+      "sha256": "4f474c6f9c90aeb616c3859eab9b1334e56408de96ca7fbf00674c78cf93dad8"
     }
   ],
-  "firma": "88f70f283150c9fd6c737be4a7cf9548e5432c7b5c5e8c347a77859cb6a63cc8"
+  "firma": "4bc672293b74895542dc6f4d1cf5c0eb73aff08907afa3766c79f53354c8afc2"
 }
